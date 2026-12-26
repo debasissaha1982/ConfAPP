@@ -1,3 +1,5 @@
 spring:
   application:
     name: ConfAPP
+  profiles:
+    active: dev
